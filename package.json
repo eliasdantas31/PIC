@@ -1,0 +1,21 @@
+{
+  "name": "projeto_faculdade",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "parcel build src/pages/index.html",
+    "dev": "parcel src/pages/index.html src/styles/main.scss src/scripts/main.js"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 0.5%",
+    "not dead"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.15.4",
+    "parcel": "^2.15.4"
+  }
+}
